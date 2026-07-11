@@ -8,7 +8,7 @@ nav_order: 1
 Welcome to the Holt documentation. Holt is a modern secure e2ee chat application with a focus on privacy and performance.
 
 <p class="tip">
-  Looking for Enterprise Support? <a href="mailto:support@holtchat.xyz">Speak with Us Today!</a><br>
+  Looking for Enterprise Support? <a href="mailto:sales@holtchat.xyz">Speak with Us Today!</a><br>
 <br>
   Get Enterprise Support and custom features, including customized login, branding and more!
 </p>
