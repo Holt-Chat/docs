@@ -1,8 +1,8 @@
 title: Holt Docs
 description: Documentation for Holt.
 
-url: "https://holt-chat.github.io"
-baseurl: "/docs"
+url: "https://docs.holtchat.xyz"
+baseurl: ""
 permalink: pretty
 
 theme: just-the-docs

@@ -1,11 +1,11 @@
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
-    <loc>https://holt.chat/sitemap-landing.xml</loc>
+    <loc>https://holtchat.xyz/sitemap-landing.xml</loc>
   </sitemap>
   <sitemap>
-    <loc>https://app.holt.chat/sitemap-main.xml</loc>
+    <loc>https://app.holtchat.xyz/sitemap-main.xml</loc>
   </sitemap>
   <sitemap>
-    <loc>https://docs.holt.chat/sitemap-docs.xml</loc>
+    <loc>https://docs.holtchat.xyz/sitemap-docs.xml</loc>
   </sitemap>
 </sitemapindex>
